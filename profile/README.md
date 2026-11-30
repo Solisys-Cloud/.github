@@ -44,7 +44,16 @@ Solisys is the consultancy of Olivier Lumeau, Senior Azure and Microsoft 365 Arc
 |---|---|---|
 | [linkedin-approve-first](https://github.com/Solisys-Cloud/linkedin-approve-first) | Free Claude skill to manage LinkedIn: Claude writes, you approve, Claude acts in your own browser through Claude in Chrome. No paid tool, no API key | Coming soon |
 
-Microsoft 365 material is on its way.
+## More articles
+
+| Topic | Article | In short |
+|---|---|---|
+| Microsoft 365 | [EWS in Exchange Online: what to do before April 1, 2027](https://www.solisys.be/blog/exchange-online-ews-retirement/) | Find what still depends on Exchange Web Services, lock it down and move to Microsoft Graph |
+| Entra ID | [What you need to do before February 1, 2027](https://www.solisys.be/blog/entra-sms-voice-retirement/) | Microsoft-provided SMS and voice authentication retires: timeline, impact and what to prepare |
+| Entra ID | [Entra ID Governance in a Zero Trust Model](https://www.solisys.be/blog/entra-id-governance-zero-trust/) | Must-haves, essentials and nice-to-haves, from emergency accounts to lifecycle workflows |
+| AI | [AI Is Already a Revolution, and Its Growth Is Exponential](https://www.solisys.be/blog/ai-revolution-exponential-growth/) | What a small business or a mid-size company can already build with AI, and what the next few years look like |
+
+All articles are on the [Solisys blog](https://www.solisys.be/blog/). Microsoft 365 repositories are on their way.
 
 ## Links
 
