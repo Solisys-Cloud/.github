@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="solisys-banner.png" alt="Solisys - Azure, Microsoft 365, identity and security, from design to day-to-day run" width="100%">
+</p>
+
 # Solisys
 
 Microsoft cloud, identity and security, from design to day-to-day run.
@@ -34,7 +38,13 @@ Solisys is the consultancy of Olivier Lumeau, Senior Azure and Microsoft 365 Arc
 |---|---|---|
 | [tls13-explained](https://github.com/Solisys-Cloud/tls13-explained) | TLS 1.3 explained with animated diagrams, an openssl and PowerShell lab and a Microsoft checklist | [What TLS 1.3 Really Does](https://www.solisys.be/blog/tls13-explained/) |
 
-Microsoft 365 and AI material is on its way.
+## AI and automation
+
+| Repository | What it is | Related article |
+|---|---|---|
+| [linkedin-approve-first](https://github.com/Solisys-Cloud/linkedin-approve-first) | Free Claude skill to manage LinkedIn: Claude writes, you approve, Claude acts in your own browser through Claude in Chrome. No paid tool, no API key | Coming soon |
+
+Microsoft 365 material is on its way.
 
 ## Links
 
